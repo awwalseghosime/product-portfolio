@@ -5,9 +5,9 @@ permalink: /about/
 ---
 # About
 
-My name is Awwal Seghosime. I am a Product Manager and Business Analyst based in Winnipeg, Manitoba, with experience building products across fintech, retail, EdTech and public-sector technology.
+My name is Awwal Seghosime. I am a Product Manager and Business Analyst based in Winnipeg, Manitoba, with 7+ years of experience building products across fintech, retail, EdTech and public-sector technology.
 
-My strength lies in bridging analysis and execution, from user research and requirements through to scalable product launches. My work has powered 20M+ users, processed $40M+ in monthly transactions, and contributed to a $15M acquisition.
+My strength lies in bridging analysis and execution, from user research and requirements through to scalable product launches. I have worked on a point-of-sale Android application used by 100K+ agents, led lending products for about 5,000 retailers, and validated a municipal permitting platform.
 
 ## What I do
 

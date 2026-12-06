@@ -1,13 +1,13 @@
 ---
 title: "FairMoney Business (PayForce)"
 order: 3
-role: Product Manager
+role: "Product Manager (earlier: Junior Product Manager, POS Hardware)"
 organization: "CrowdForce and PayForce, acquired by FairMoney in 2023"
-period: "Feb 2021 to Aug 2022"
+period: "Jul 2020 to Aug 2022"
 team: "Product manager; engineering lead"
 stack: "C#, Node.js"
 tools: "Jira, Figma, Swagger, Postman, Google Workspace"
-summary: "A pivot from agency banking to payment collection and business banking for small businesses and artisans, which processed over $40M in monthly transactions."
+summary: "A pivot from agency banking to payment collection and business banking for small businesses and artisans, plus the Terminal Management Portal for the POS hardware fleet."
 links:
   - label: PayForce website
     url: "https://www.payforce.network/"
@@ -44,7 +44,8 @@ The solution was a pivot to provide payment collection and banking services to s
 
 ## My role
 
-- Led stakeholder research through surveys and discussions with field staff and PayForce POS agents to identify pain points and desired features.
+- Led stakeholder research through surveys and discussions with field staff and PayForce POS agents to identify pain points and desired features, and led about 40 merchant interviews that found fragmented inventory, sales and payment records and no cross-branch visibility.
+- Defined requirements and acceptance criteria for PayForce Shop (later FairMoney Business): inventory tracking, reconciliation and multi-branch role-based access.
 - Developed and implemented a hybrid project management approach combining Scrum, Kanban and XP, and served as Scrum Master to manage the product backlog.
 - Facilitated sessions to map user value streams, organize use cases and define core features.
 - Created the user interface design and experience flows, including the CrowdForce Terminal Management Portal.
@@ -52,19 +53,22 @@ The solution was a pivot to provide payment collection and banking services to s
 - Led quality assurance by developing and executing test cases for APIs, endpoints, user stories and performance testing.
 - Managed alpha and beta testing phases, gathering user feedback on experience, functionality and performance to drive product iterations.
 - Designed and executed the product launch strategy.
+- Owned the PayForce POS Android application backlog, working with engineering and QA on performance testing and transaction issues for 100K+ agents and 5M+ users.
 
 ## My UI/UX contribution
 
 <p class="subhead">From my project notes</p>
 
+- Partnered with designers on wireframes and ran walkthroughs with engineering for PayForce Shop.
 - Created the user interface design and experience flows, including the [CrowdForce Terminal Management Portal](https://www.figma.com/design/X6XF8tSQLKPqLoy2acgE5H/CrowdForce-Terminal-Management-Portal).
 - Facilitated sessions to map user value streams, organize use cases and define core features.
-- Led stakeholder research through surveys and discussions with field staff and PayForce POS agents to identify pain points and desired features.
+- Led stakeholder research through surveys and discussions with field staff and PayForce POS agents to identify pain points and desired features, and led about 40 merchant interviews that found fragmented inventory, sales and payment records and no cross-branch visibility.
+- Defined requirements and acceptance criteria for PayForce Shop (later FairMoney Business): inventory tracking, reconciliation and multi-branch role-based access.
 - Managed alpha and beta testing phases, gathering user feedback on experience, functionality and performance to drive product iterations.
 
 <p class="subhead">What this work involved</p>
 
-- <span class="confirm">The Terminal Management Portal is an internal tool for managing POS terminals. I would describe its main screens here, for example the terminal list, a terminal detail view and the status and update views. Confirm the scope.</span>
+- The Terminal Management Portal is an in-house platform for the POS hardware fleet, covering inventory, maintenance, performance monitoring and remote software updates. It replaced Excel records and engineer-run SQL pulls, which I had analyzed to define the requirements. I built it while working as Product Owner for POS hardware (July 2020 to February 2021). <span class="confirm">I would describe its main screens here, for example the terminal list, a terminal detail view and the update view.</span>
 - <span class="confirm">Research with field staff and POS agents gave the pain points. The value stream sessions turned those pain points into use cases, and the use cases became the screens and flows.</span>
 - <span class="confirm">Alpha and beta users tested the desktop POS software, the hardware and the banking app. Their feedback on experience went back into the design before the wider launch.</span>
 
@@ -86,9 +90,9 @@ The solution was a pivot to provide payment collection and banking services to s
 
 ## The outcomes
 
-- The product processed over $40 million in monthly transactions and earned widespread trust in the business community.
-- PayForce Shop set a new benchmark for agency banking and payment solutions.
-- FairMoney acquired PayForce in March 2023, which shows the market value and relevance of the solution.
+- Owned the backlog of the PayForce POS Android application used by 100K+ agents and 5M+ end users.
+- Moved a fleet that was managed in spreadsheets and ad hoc database pulls onto one portal for inventory, maintenance, monitoring and remote updates.
+- PayForce was acquired by FairMoney in March 2023, and FairMoney reported more than 10,000 active PayForce merchants a month later.
 
 ## Screenshots
 

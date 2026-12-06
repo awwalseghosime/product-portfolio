@@ -3,7 +3,7 @@ title: "HadiFinance: Credix by Hadi"
 order: 2
 role: "Co-Founder and Head of Product"
 organization: HadiFinance
-period: "Dec 2022 to May 2023"
+period: "Sep 2022 to Dec 2024"
 team: "Startup CEO and product owner; engineering lead"
 stack: "Python, React Native"
 tools: "Figma, Slack, Jira, Swagger, Postman"
@@ -22,6 +22,8 @@ sources:
     url: "https://guardian.ng/saturday-magazine/brand-intelligence/hadi-finance-boosts-financial-inclusion-in-informal-markets/"
   - title: "TechCabal: How Hadi Finance is building trust (October 2025)"
     url: "https://techcabal.com/2025/10/25/how-hadi-finance-is-building-trust-day-1-1000/"
+  - title: "Google Play: HadiFinance"
+    url: "https://play.google.com/store/apps/details?id=com.hadifinance.hadifinanceapp"
   - title: "CB Insights: Hadi Finance company profile"
     url: "https://www.cbinsights.com/company/hadi-finance"
 ---
@@ -45,17 +47,18 @@ HadiFinance is a B2B Android platform that reimagines inventory financing. It en
 I led the end-to-end lifecycle of Credix by Hadi, from concept to launch, driving product vision, user experience and delivery across cross-functional teams.
 
 - **Agile delivery:** designed a hybrid agile framework (Scrum, Kanban and XP); managed the roadmap, backlog and team velocity.
-- **User research:** interviewed 40+ retailers and distributors to define user needs, personas and product use cases.
+- **User research:** led monthly interviews with about 30 retailers and 3 manufacturers, read against usage data, to define user needs, personas and use cases. This work led the move from a B2B marketplace to inventory financing.
 - **UX and architecture:** created wireframes, mapped user flows and collaborated on scalable system architecture.
 - **Quality and testing:** led API and feature testing (Postman and manual), coordinated alpha testing and iterated based on live user feedback.
-- **Launch and feedback:** managed the go-to-market rollout, onboarding and post-launch feedback loops to guide iterations.
+- **Launch and feedback:** managed the go-to-market rollout, onboarding and post-launch feedback loops to guide iterations. The lending workflows, with Duplo-funded payments, launched in two markets.
 - **Documentation:** authored the MVP spec, technical documentation and end-user guide to align stakeholders and speed up handoffs.
+- **Team building:** established the product and technology function, recruiting engineers, DevOps specialists, designers and product owners to deliver two products.
 
 ## My UI/UX contribution
 
 <p class="subhead">From my project notes</p>
 
-- Interviewed 40+ retailers and distributors to define user needs, personas and product use cases.
+- Led monthly interviews with about 30 retailers and 3 manufacturers, read against usage data, to define user needs, personas and use cases.
 - Created wireframes, mapped user flows and collaborated on scalable system architecture. The flows and process are kept on a [Figma process board](https://www.figma.com/board/ClnTepKxjF04gEZZb9Qerd/Hadi-Process).
 - Built dynamic reminders and in-app nudges around actual user behaviour and communication preferences.
 - Authored the end-user guide and managed onboarding and post-launch feedback loops.
@@ -69,7 +72,7 @@ I led the end-to-end lifecycle of Credix by Hadi, from concept to launch, drivin
 ## The decisions I made
 
 - Used a hybrid agile framework (Scrum, Kanban and XP) and managed the roadmap, backlog and team velocity. <span class="confirm">The reason: a small startup team needed fixed review points and also fast, flexible delivery.</span>
-- Interviewed 40+ retailers and distributors before designing, so the personas and use cases came from real users.
+- Moved from a B2B marketplace to inventory financing after monthly interviews with retailers and manufacturers, read against usage data.
 - Built a behaviour-aware credit scoring engine around informal retail finance patterns. <span class="confirm">The reason: informal retailers rarely have formal credit histories, so repayment behaviour was a better signal.</span>
 - Used dynamic reminders and in-app nudges, designed around how each user actually communicates, to support repayment.
 - Wrote an MVP spec first, so that stakeholders and the engineers shared one scope. <span class="confirm">Confirm the order.</span>
@@ -84,10 +87,9 @@ I led the end-to-end lifecycle of Credix by Hadi, from concept to launch, drivin
 
 ## The outcomes
 
-- Empowered 5,000+ underserved retailers with access to nearly $1M in inventory credit, driving real business growth through streamlined onboarding and user-first design.
-- Cut loan default rates by 17% by designing a behavior-aware, data-driven credit scoring engine tailored to informal retail finance patterns.
-- Boosted repayment rates using dynamic reminders and in-app nudges, built around actual user behavior and communication preferences.
-- Led a data-sharing initiative with 200+ commercial bankers, enabling broader financial inclusion by converting app insights into inclusive lending models.
+- Launched the lending workflows with Duplo-funded payments in two markets, delivering nearly $1M in loans to about 5,000 retailers.
+- Established a product and technology function that delivered two products.
+- The Credix app is live on Google Play under the HadiFinance listing, and the company has since expanded into products such as invoice financing and asset financing.
 
 ## Screenshots
 
