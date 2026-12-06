@@ -8,6 +8,8 @@ stack: "AMANDA (case management), Permits Online portal, Azure DevOps"
 summary: "Validated the move of about 50 permit types online, where Development and Building permit reviews now run in parallel and processing times are published."
 links:
   - label: Permits Online portal
+    url: "https://permitsonline.winnipeg.ca/"
+  - label: Building and trade permits info
     url: "https://www.winnipeg.ca/building-development/building-renovating/building-trade-permits"
 sources:
   - title: "City of Winnipeg: Housing Accelerator Fund"

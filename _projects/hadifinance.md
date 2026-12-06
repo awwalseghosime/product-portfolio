@@ -11,6 +11,8 @@ summary: "A B2B Android platform that lets distributors and wholesalers offer st
 links:
   - label: HadiFinance website
     url: "https://www.hadifinance.com/"
+  - label: Web app
+    url: "https://app.hadifinance.com/register"
   - label: Android app
     url: "https://play.google.com/store/apps/details?id=com.hadifinance.hadifinanceapp"
 sources:
