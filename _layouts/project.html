@@ -22,4 +22,12 @@ layout: default
   {% endif %}
 
   {{ content }}
+
+  {% if page.sources %}
+  <h2>Sources</h2>
+  <p class="sources-note">Public information used to give context for this project.</p>
+  <ul class="sources">
+    {% for src in page.sources %}<li><a href="{{ src.url }}">{{ src.title }}</a></li>{% endfor %}
+  </ul>
+  {% endif %}
 </article>

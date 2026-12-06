@@ -2,8 +2,8 @@
 title: "FairMoney Business (PayForce)"
 order: 3
 role: Product Manager
-organization: "PayForce, later acquired by FairMoney"
-period: "2021"
+organization: "CrowdForce and PayForce, acquired by FairMoney in 2023"
+period: "Feb 2021 to Aug 2022"
 team: "Product manager; engineering lead"
 stack: "C#, Node.js"
 tools: "Jira, Figma, Swagger, Postman, Google Workspace"
@@ -15,15 +15,26 @@ links:
     url: "https://play.google.com/store/apps/details?id=com.payforceapp"
   - label: Terminal Management Portal (Figma)
     url: "https://www.figma.com/design/X6XF8tSQLKPqLoy2acgE5H/CrowdForce-Terminal-Management-Portal"
+sources:
+  - title: "TechCrunch: FairMoney acquires PayForce (March 14, 2023)"
+    url: "https://techcrunch.com/2023/03/14/nigerian-credit-led-fintech-fairmoney-acquires-payforce-in-retail-merchant-banking-play/"
+  - title: "TechCabal: Conversation with FairMoney CEO Laurin Hainy (April 2023)"
+    url: "https://techcabal.com/2023/04/27/acquiring-payforce-by-fairmoney-hitting-10000-active-merchants-in-a-month-and-building-africas-money-story-a-conversation-with-laurin-hainy-ceo-co-founder-of-fairmoney/"
+  - title: "Techloy: FairMoney acquires PayForce to expand financial services for merchants"
+    url: "https://techloy.com/fairmoney-acquires-payforce-to-expand-financial-services-for-merchants-in-nigeria"
 ---
 
-## Problem
+## Context
+
+PayForce was a sub-brand of CrowdForce, a Y Combinator backed company that ran an agency banking network in Nigeria. In March 2023 FairMoney, a credit-led digital bank, acquired PayForce to serve merchants and small businesses. FairMoney reported more than 10,000 active PayForce merchants a month after the deal, and set a goal of 100,000.
+
+## The problem
 
 The agency banking market had become oversaturated, with over 2 million POS devices competing for market share among 150 companies. While this proliferation benefits customers, it creates a challenging environment for companies to differentiate themselves beyond pricing and marketing. By 2022, the market had consolidated, making it increasingly difficult to maintain a competitive edge.
 
 PayForce needed to find a new market segment that was less influenced by flashy marketing, lower pricing or superficial technology changes, and pivot towards more stable, long-term customers. However, this pivot was limited by the company's existing capabilities, technological expertise and market positioning.
 
-## Solution
+## The solution
 
 The solution was a pivot to provide payment collection and banking services to sole proprietors, small and medium-sized enterprises, and artisans who needed reliable payment and business banking. This approach built on PayForce's existing agency banking expertise, which allowed a smooth transition. The solution had three components:
 
@@ -42,6 +53,43 @@ The solution was a pivot to provide payment collection and banking services to s
 - Managed alpha and beta testing phases, gathering user feedback on experience, functionality and performance to drive product iterations.
 - Designed and executed the product launch strategy.
 
-## Impact
+## My UI/UX contribution
 
-The product processed over $40 million in monthly transactions and earned widespread trust in the business community. By addressing critical market gaps and delivering dependable financial services, PayForce Shop set a new benchmark for agency banking and payment solutions. This success led to its acquisition by FairMoney for $15 million, which demonstrates the solution's market value and relevance.
+<p class="subhead">From my project notes</p>
+
+- Created the user interface design and experience flows, including the [CrowdForce Terminal Management Portal](https://www.figma.com/design/X6XF8tSQLKPqLoy2acgE5H/CrowdForce-Terminal-Management-Portal).
+- Facilitated sessions to map user value streams, organize use cases and define core features.
+- Led stakeholder research through surveys and discussions with field staff and PayForce POS agents to identify pain points and desired features.
+- Managed alpha and beta testing phases, gathering user feedback on experience, functionality and performance to drive product iterations.
+
+<p class="subhead">What this work involved</p>
+
+- <span class="confirm">The Terminal Management Portal is an internal tool for managing POS terminals. I would describe its main screens here, for example the terminal list, a terminal detail view and the status and update views. Confirm the scope.</span>
+- <span class="confirm">Research with field staff and POS agents gave the pain points. The value stream sessions turned those pain points into use cases, and the use cases became the screens and flows.</span>
+- <span class="confirm">Alpha and beta users tested the desktop POS software, the hardware and the banking app. Their feedback on experience went back into the design before the wider launch.</span>
+
+## The decisions I made
+
+- Pivoted from agency banking to sole proprietors, small businesses and artisans, because they offer more stable, long-term customers than a price-driven agent market.
+- Split the solution into three parts: desktop POS software, POS hardware and a banking app. <span class="confirm">Each part serves a different job for the same merchant.</span>
+- Combined Scrum, Kanban and XP, and acted as Scrum Master for the backlog. <span class="confirm">The reason: the work mixed planned releases with fast fixes.</span>
+- Mapped user value streams before choosing core features. <span class="confirm">The reason: features followed the way a merchant earns, pays and saves.</span>
+- Chose the technology stack (C# and Node.js) together with engineering.
+- Ran alpha and beta phases before the full launch, and wrote the launch strategy.
+
+## The challenges
+
+- PayForce had to move into a new market while limited by its existing capabilities, technology skills and market position.
+- <span class="confirm">Three products had to feel like one. A merchant who takes a card payment, checks inventory and moves money should not meet three different experiences.</span>
+- <span class="confirm">Hardware raises the cost of a mistake, because a faulty terminal cannot be patched as quickly as an app.</span>
+- <span class="confirm">Merchants handle real money every day, so trust, reliability and testing of APIs and performance were not optional.</span>
+
+## The outcomes
+
+- The product processed over $40 million in monthly transactions and earned widespread trust in the business community.
+- PayForce Shop set a new benchmark for agency banking and payment solutions.
+- FairMoney acquired PayForce in March 2023, which shows the market value and relevance of the solution.
+
+## Screenshots
+
+<p class="review-only">No screenshots yet. The Figma Terminal Management Portal file is linked above. Pick the frames you want to show and I will add them. The Notion banner image is also available.</p>

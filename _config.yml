@@ -4,6 +4,10 @@ description: Case studies in product management and business analysis across fin
 url: "https://awwalseghosime.github.io"
 baseurl: "/product-portfolio"
 
+# Draft review mode: highlights every line that still needs Awwal to confirm it.
+# Set to false before the site goes public.
+review_mode: true
+
 collections:
   projects:
     output: true

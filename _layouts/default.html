@@ -7,7 +7,8 @@
   <meta name="description" content="{{ page.summary | default: site.description }}">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
-<body>
+<body{% if site.review_mode %} class="review"{% endif %}>
+  {% if site.review_mode %}<div class="review-banner">Draft review mode. Highlighted text still needs confirmation before this site goes public.</div>{% endif %}
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
