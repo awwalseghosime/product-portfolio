@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<article class="project">
+  <p class="back"><a href="{{ '/projects/' | relative_url }}">&larr; All projects</a></p>
+  <h1>{{ page.title }}</h1>
+  <p class="lede">{{ page.summary }}</p>
+
+  <dl class="facts">
+    <div><dt>Role</dt><dd>{{ page.role }}</dd></div>
+    <div><dt>Organization</dt><dd>{{ page.organization }}</dd></div>
+    <div><dt>Period</dt><dd>{{ page.period }}</dd></div>
+    {% if page.team %}<div><dt>Team</dt><dd>{{ page.team }}</dd></div>{% endif %}
+    {% if page.stack %}<div><dt>Technology</dt><dd>{{ page.stack }}</dd></div>{% endif %}
+    {% if page.tools %}<div><dt>Tools</dt><dd>{{ page.tools }}</dd></div>{% endif %}
+  </dl>
+
+  {% if page.links %}
+  <p class="links">
+    {% for link in page.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% unless forloop.last %} &middot; {% endunless %}{% endfor %}
+  </p>
+  {% endif %}
+
+  {{ content }}
+</article>

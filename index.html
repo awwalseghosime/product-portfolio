@@ -1,0 +1,31 @@
+---
+layout: default
+title: Home
+---
+<section class="hero">
+  <p class="kicker">Product Manager and Business Analyst</p>
+  <h1>I figure out the what, why and how of systems and processes.</h1>
+  <p class="lede">I am drawn to understanding why processes are triggered, how they flow, and where they can be improved. That curiosity, combined with a love for design and development, drives me to build solutions that are simple, elegant and useful.</p>
+  <p>My work spans fintech, retail, EdTech and public-sector technology. I bridge analysis and execution, from user research and requirements through to scalable product launches.</p>
+
+  <ul class="stats">
+    <li><strong>20M+</strong>users reached</li>
+    <li><strong>$40M+</strong>monthly transactions processed</li>
+    <li><strong>$15M</strong>acquisition contributed to</li>
+  </ul>
+</section>
+
+<h2>Selected projects</h2>
+<div class="cards">
+  {% assign projects = site.projects | sort: "order" %}
+  {% for project in projects %}
+  <a class="card" href="{{ project.url | relative_url }}">
+    <h3>{{ project.title }}</h3>
+    <div class="meta">{{ project.role }} &middot; {{ project.organization }} &middot; {{ project.period }}</div>
+    <p>{{ project.summary }}</p>
+  </a>
+  {% endfor %}
+</div>
+
+<h2>Get in touch</h2>
+<p><a href="https://www.linkedin.com/in/awwalseghosime">LinkedIn</a> &middot; <a href="mailto:awwalseghosime@gmail.com">awwalseghosime@gmail.com</a></p>

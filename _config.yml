@@ -1,0 +1,23 @@
+title: Awwal Seghosime
+tagline: Product Manager and Business Analyst
+description: Case studies in product management and business analysis across fintech, EdTech and public-sector technology.
+url: "https://awwalseghosime.github.io"
+baseurl: "/product-portfolio"
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: project
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
