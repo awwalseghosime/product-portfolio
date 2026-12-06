@@ -7,7 +7,7 @@ period: "Jul 2020 to Aug 2022"
 team: "Product manager; engineering lead"
 stack: "C#, Node.js"
 tools: "Jira, Figma, Swagger, Postman, Google Workspace"
-summary: "A pivot from agency banking to payment collection and business banking for small businesses and artisans, plus the Terminal Management Portal for the POS hardware fleet."
+summary: "A pivot from agency banking to payment collection and inventory management for small businesses, splitting the business into PayForce Shop (payments and inventory on one platform), POS hardware and agency banking. Plus the Terminal Management Portal for the hardware fleet."
 links:
   - label: PayForce website
     url: "https://www.payforce.network/"
@@ -36,11 +36,11 @@ PayForce needed to find a new market segment that was less influenced by flashy 
 
 ## The solution
 
-The solution was a pivot to provide payment collection and banking services to sole proprietors, small and medium-sized enterprises, and artisans who needed reliable payment and business banking. This approach built on PayForce's existing agency banking expertise, which allowed a smooth transition. The solution had three components:
+The solution was a pivot to provide payment collection and banking services to sole proprietors, small and medium-sized enterprises, and artisans who needed reliable payment and business banking. This approach built on PayForce's existing agency banking expertise, which allowed a smooth transition. The business was split into three parts:
 
-- A point-of-sale desktop software for inventory management and payment collection.
-- POS hardware for card payments.
-- A banking app for business savings and quick access to capital.
+- **PayForce Shop** (later FairMoney Business): a payment collection system for retailers and merchants to accept customer payments, with a built-in inventory management system. Because payments and inventory lived on the same platform, reconciliation happened automatically as each payment was made — payment was the trigger for reconciliation, removing the need to manually reconcile sales against inventory in disjointed systems. PayForce Shop also supported managing payments across multiple stores under one business, with role-based permissions for different users (sales staff, office managers, store owners and business owners).
+- **POS hardware**: card payment terminals for merchants.
+- **Agency banking**: separated out as its own solution, distinct from PayForce Shop.
 
 ## My role
 
@@ -75,7 +75,7 @@ The solution was a pivot to provide payment collection and banking services to s
 ## The decisions I made
 
 - Pivoted from agency banking to sole proprietors, small businesses and artisans, because they offer more stable, long-term customers than a price-driven agent market.
-- Split the solution into three parts: desktop POS software, POS hardware and a banking app. <span class="confirm">Each part serves a different job for the same merchant.</span>
+- Split the business into three parts: PayForce Shop (the payment and inventory platform), POS hardware, and agency banking as a separate solution. PayForce Shop became FairMoney Business after the acquisition.
 - Combined Scrum, Kanban and XP, and acted as Scrum Master for the backlog. <span class="confirm">The reason: the work mixed planned releases with fast fixes.</span>
 - Mapped user value streams before choosing core features. <span class="confirm">The reason: features followed the way a merchant earns, pays and saves.</span>
 - Chose the technology stack (C# and Node.js) together with engineering.
