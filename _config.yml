@@ -6,7 +6,7 @@ baseurl: "/product-portfolio"
 
 # Draft review mode: highlights every line that still needs Awwal to confirm it.
 # Set to false before the site goes public.
-review_mode: true
+review_mode: false
 
 collections:
   projects:
