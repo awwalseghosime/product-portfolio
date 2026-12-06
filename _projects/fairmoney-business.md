@@ -13,8 +13,6 @@ links:
     url: "https://www.payforce.network/"
   - label: Android app
     url: "https://play.google.com/store/apps/details?id=com.payforceapp"
-  - label: Terminal Management Portal (Figma)
-    url: "https://www.figma.com/design/X6XF8tSQLKPqLoy2acgE5H/CrowdForce-Terminal-Management-Portal"
 sources:
   - title: "TechCrunch: FairMoney acquires PayForce (March 14, 2023)"
     url: "https://techcrunch.com/2023/03/14/nigerian-credit-led-fintech-fairmoney-acquires-payforce-in-retail-merchant-banking-play/"
@@ -60,7 +58,7 @@ The solution was a pivot to provide payment collection and banking services to s
 <p class="subhead">From my project notes</p>
 
 - Partnered with designers on wireframes and ran walkthroughs with engineering for PayForce Shop.
-- Created the user interface design and experience flows, including the [CrowdForce Terminal Management Portal](https://www.figma.com/design/X6XF8tSQLKPqLoy2acgE5H/CrowdForce-Terminal-Management-Portal).
+- Created the user interface design and experience flows, including the CrowdForce Terminal Management Portal.
 - Facilitated sessions to map user value streams, organize use cases and define core features.
 - Led stakeholder research through surveys and discussions with field staff and PayForce POS agents to identify pain points and desired features, and led about 40 merchant interviews that found fragmented inventory, sales and payment records and no cross-branch visibility.
 - Defined requirements and acceptance criteria for PayForce Shop (later FairMoney Business): inventory tracking, reconciliation and multi-branch role-based access.

@@ -13,8 +13,6 @@ links:
     url: "https://www.hadifinance.com/"
   - label: Android app
     url: "https://play.google.com/store/apps/details?id=com.hadifinance.hadifinanceapp"
-  - label: Process board (Figma)
-    url: "https://www.figma.com/board/ClnTepKxjF04gEZZb9Qerd/Hadi-Process"
 sources:
   - title: "ThisDay: Hadi Finance boosts financial inclusion in informal markets (February 2023)"
     url: "https://www.thisdaylive.com/2023/02/15/hadi-finance-boosts-financial-inclusion-in-informal-markets/"
@@ -59,7 +57,7 @@ I led the end-to-end lifecycle of HadiFinance from concept to launch, driving pr
 <p class="subhead">From my project notes</p>
 
 - Led monthly interviews with about 30 retailers and 3 manufacturers, read against usage data, to define user needs, personas and use cases.
-- Created wireframes, mapped user flows and collaborated on scalable system architecture. The flows and process are kept on a [Figma process board](https://www.figma.com/board/ClnTepKxjF04gEZZb9Qerd/Hadi-Process).
+- Created wireframes, mapped user flows and collaborated on scalable system architecture. The flows and process are kept on a Figma process board.
 - Built dynamic reminders and in-app nudges around actual user behaviour and communication preferences.
 - Authored the end-user guide and managed onboarding and post-launch feedback loops.
 
